@@ -14,8 +14,8 @@ require (
 	github.com/the-protobuf-project/cache v0.5.0
 	github.com/the-protobuf-project/mcp v1.7.9
 	github.com/the-protobuf-project/runtime-go/agents v0.0.0-20261029160324-bb3b424dbd45
-	github.com/the-protobuf-project/service v0.4.2
-	github.com/the-protobuf-project/store v1.8.0
+	github.com/the-protobuf-project/service v0.5.0
+	github.com/the-protobuf-project/store v1.9.1
 	google.golang.org/genproto v0.0.0-20261019180522-ce908d29299b
 	google.golang.org/genproto/googleapis/api v0.0.0-20261110000943-09e21b237f2c
 	google.golang.org/grpc v1.85.0
@@ -24,7 +24,7 @@ require (
 
 require (
 	github.com/google/jsonschema-go v0.4.3 // indirect
-	github.com/modelcontextprotocol/go-sdk v1.8.0 // indirect
+	github.com/modelcontextprotocol/go-sdk v1.9.0 // indirect
 	github.com/segmentio/asm v1.2.1 // indirect
 	github.com/segmentio/encoding v0.5.4 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
